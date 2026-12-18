@@ -1,0 +1,1 @@
+import{W as e,p as t}from"./index-DgyUEOXj.js";function n(n){let r=e(null),i=e(null),a=e(!1),o=0;return{data:r,error:i,loading:a,load:async function(){let e=++o;a.value=!0;try{let t=await n();e===o&&(r.value=t,i.value=null)}catch(n){if(!(n instanceof t))throw n;e===o&&(i.value=n)}finally{e===o&&(a.value=!1)}}}}export{n as t};

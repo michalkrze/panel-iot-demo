@@ -1,0 +1,1 @@
+import{D as e,J as t,M as n,N as r,w as i,y as a}from"./index-DgyUEOXj.js";var o=[`value`],s=e({__name:`SelectOptions`,props:{options:{}},setup(e){return(s,c)=>(n(!0),i(a,null,r(e.options,e=>(n(),i(`option`,{key:e.value,value:e.value},t(e.label),9,o))),128))}});export{s as t};
